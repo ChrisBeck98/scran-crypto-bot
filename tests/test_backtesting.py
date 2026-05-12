@@ -440,7 +440,7 @@ def test_loader_csv_exists_check(tmp_path):
 def test_optimiser_filters_invalid_ema():
     """EMA fast >= slow combinations must be filtered out."""
     import itertools
-    from app.backtesting.optimiser import DEFAULT_GRID
+    from app.backtesting.optimiser import TECHNICAL_GRID  # noqa: F401
 
     grid = {
         "technical_ema_fast": [9, 12, 26],
