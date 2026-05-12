@@ -28,6 +28,7 @@ from app.core.models import ExitConfig, OrderResult, Position, Ticker, TradeSign
 from app.core.state_manager import StateManager
 from app.dashboard.state_writer import build_state_snapshot
 from app.exchanges.paper_exchange import PaperExchange
+from app.exchanges.ccxt_exchange import CCXTExchange
 from app.logging_config import setup_logging
 from app.portfolio.cgt_tracker import CGTTracker
 from app.portfolio.pnl_calculator import PnLCalculator
@@ -72,6 +73,31 @@ def build_signal_source(config: BotConfig, clock, **kwargs) -> BaseSignalSource:
         return OnchainSignalSource()
     else:
         raise ValueError(f"Unknown signal_source: {config.signal_source}")
+
+
+def build_exchange(config: BotConfig, clock) -> "PaperExchange | CCXTExchange":
+    """
+    Instantiate the correct exchange for the configured mode.
+
+    Paper mode (default):
+      Returns PaperExchange — simulated fills, no API keys required.
+
+    Live mode:
+      Returns CCXTExchange — real Kraken orders.
+      Both config.bot_mode == "live" AND config.live_trading_enabled == True
+      must be set; CCXTExchange enforces this at order time.
+    """
+    if config.bot_mode == "live" and config.live_trading_enabled:
+        log.info("Exchange: LIVE mode — using CCXTExchange (Kraken)")
+        return CCXTExchange(config, clock)
+    else:
+        if config.bot_mode == "live" and not config.live_trading_enabled:
+            log.warning(
+                "BOT_MODE=live but LIVE_TRADING_ENABLED=false — "
+                "falling back to PaperExchange for safety"
+            )
+        log.info("Exchange: PAPER mode — using PaperExchange (simulated)")
+        return PaperExchange(config, clock)
 
 
 def _exit_config_from(config: BotConfig, signal: "TradeSignal | None" = None) -> ExitConfig:
@@ -422,7 +448,7 @@ async def run() -> None:
 
     fetcher = MarketDataFetcher()
 
-    exchange = PaperExchange(config, clock)
+    exchange = build_exchange(config, clock)
     portfolio = PortfolioManager(config, clock)
     position_tracker = PositionTracker(db, clock)
     pnl_calc = PnLCalculator()
@@ -433,12 +459,13 @@ async def run() -> None:
     notifier = DiscordNotifier(config)
     scheduler = BacktestScheduler(config)
 
-    log.info(f"Bot starting — mode={config.bot_mode} balance=£{exchange.balance:.2f}")
+    starting_balance = exchange.balance  # 0.0 for live (real balance fetched on first tick)
+    log.info(f"Bot starting — mode={config.bot_mode} balance=£{starting_balance:.2f}")
     log.info(
         f"Core allocated: £{portfolio.get_core_allocated_gbp():.2f} | "
         f"Reserve: £{portfolio.get_reserve_gbp():.2f}"
     )
-    await notifier.send_startup(exchange.balance, config.bot_mode)
+    await notifier.send_startup(starting_balance, config.bot_mode)
     if config.backtest_schedule_enabled:
         next_run = scheduler.get_next_run_date()
         log.info(
@@ -470,7 +497,8 @@ async def run() -> None:
                     for s, t in tickers.items()
                 )
                 log.info(f"Prices: {price_summary}")
-                # Seed the paper exchange with live mid prices
+                # Seed paper exchange with live mid prices
+                # (CCXTExchange.set_mock_price is a no-op — prices come from Kraken directly)
                 for symbol, ticker in tickers.items():
                     mid = round((ticker.bid + ticker.ask) / 2, 2)
                     exchange.set_mock_price(symbol, mid)
@@ -549,3 +577,7 @@ async def run() -> None:
 
         log.info(f"Sleeping {config.poll_interval_seconds}s")
         await asyncio.sleep(config.poll_interval_seconds)
+
+    # Clean up exchange connection on exit
+    if hasattr(exchange, 'close'):
+        await exchange.close()

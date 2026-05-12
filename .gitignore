@@ -12,6 +12,8 @@ build/
 .venv/
 venv/
 
+logs/
+
 # Data files — large CSVs and runtime state
 data/historical/
 data/backtest_results/
