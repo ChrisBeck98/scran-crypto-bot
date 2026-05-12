@@ -1,0 +1,31 @@
+# Environment — NEVER commit this, contains API keys
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Data files — large CSVs and runtime state
+data/historical/
+data/backtest_results/
+data/bot_state.json
+data/scheduler_state.json
+data/autonomous_optimiser_state.json
+data/signals/
+data/trade_log.jsonl
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db

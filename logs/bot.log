@@ -1,0 +1,1555 @@
+[2026-05-12 00:01:02,393] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,115.70 (-0.6%)
+[2026-05-12 00:01:02,400] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:01:02,400] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:02:05,686] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,097.00 (-0.6%)
+[2026-05-12 00:02:05,689] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:02:05,689] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:03:08,748] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,079.70 (-0.6%)
+[2026-05-12 00:03:08,751] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:03:08,764] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:04:11,732] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,072.10 (-0.6%)
+[2026-05-12 00:04:11,736] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:04:11,736] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:05:14,734] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,081.60 (-0.6%)
+[2026-05-12 00:05:14,737] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:05:14,738] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:06:17,671] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,081.60 (-0.6%)
+[2026-05-12 00:06:17,674] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:06:17,675] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:07:20,645] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,081.50 (-0.6%)
+[2026-05-12 00:07:20,648] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:07:20,649] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:08:23,633] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,060.00 (-0.7%)
+[2026-05-12 00:08:23,635] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:08:23,636] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:09:26,607] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,046.10 (-0.7%)
+[2026-05-12 00:09:26,610] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:09:26,610] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:10:29,617] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,031.60 (-0.7%)
+[2026-05-12 00:10:29,620] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:10:29,620] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:11:32,555] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,031.60 (-0.7%)
+[2026-05-12 00:11:32,558] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:11:32,558] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:12:35,520] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,033.10 (-0.7%)
+[2026-05-12 00:12:35,523] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:12:35,524] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:13:38,718] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,033.10 (-0.7%)
+[2026-05-12 00:13:38,721] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:13:38,721] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:14:41,652] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,033.10 (-0.7%)
+[2026-05-12 00:14:41,655] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:14:41,656] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:15:44,588] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,033.50 (-0.7%)
+[2026-05-12 00:15:44,592] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:15:44,592] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:16:47,562] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,033.50 (-0.7%)
+[2026-05-12 00:16:47,565] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:16:47,565] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:17:50,522] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,033.50 (-0.7%)
+[2026-05-12 00:17:50,525] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:17:50,526] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:18:53,470] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,023.60 (-0.7%)
+[2026-05-12 00:18:53,474] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:18:53,474] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:19:58,439] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,023.00 (-0.7%)
+[2026-05-12 00:19:58,442] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:19:58,442] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:21:01,408] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,020.00 (-0.7%)
+[2026-05-12 00:21:01,411] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:21:01,411] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:22:04,352] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,005.70 (-0.8%)
+[2026-05-12 00:22:04,355] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:22:04,356] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:23:07,348] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,005.70 (-0.8%)
+[2026-05-12 00:23:07,351] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:23:07,351] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:24:10,286] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,985.80 (-0.8%)
+[2026-05-12 00:24:10,289] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:24:10,290] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:25:13,250] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,005.50 (-0.8%)
+[2026-05-12 00:25:13,253] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:25:13,253] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:26:16,278] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,005.50 (-0.8%)
+[2026-05-12 00:26:16,281] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:26:16,281] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:27:19,243] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,005.50 (-0.8%)
+[2026-05-12 00:27:19,246] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:27:19,246] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:28:22,206] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,994.40 (-0.8%)
+[2026-05-12 00:28:22,209] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:28:22,209] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:29:26,329] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,994.40 (-0.8%)
+[2026-05-12 00:29:26,332] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:29:26,332] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:30:29,345] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,982.80 (-0.8%)
+[2026-05-12 00:30:29,349] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:30:29,349] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:31:32,627] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,021.50 (-0.7%)
+[2026-05-12 00:31:32,630] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:31:32,631] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:32:35,621] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,022.80 (-0.7%)
+[2026-05-12 00:32:35,624] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:32:35,624] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:33:38,747] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,037.30 (-0.7%)
+[2026-05-12 00:33:38,750] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:33:38,750] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:34:41,825] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,037.30 (-0.7%)
+[2026-05-12 00:34:41,829] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:34:41,829] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:35:46,808] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,059.90 (-0.7%)
+[2026-05-12 00:35:46,811] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:35:46,811] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:36:49,796] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,059.90 (-0.7%)
+[2026-05-12 00:36:49,798] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:36:49,799] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:37:52,758] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,059.90 (-0.7%)
+[2026-05-12 00:37:52,761] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:37:52,761] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:38:56,259] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,054.80 (-0.7%)
+[2026-05-12 00:38:56,262] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:38:56,262] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:40:01,209] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,060.00 (-0.7%)
+[2026-05-12 00:40:01,212] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:40:01,213] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:41:04,282] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,052.90 (-0.7%)
+[2026-05-12 00:41:04,285] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:41:04,286] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:42:07,549] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,123.30 (-0.6%)
+[2026-05-12 00:42:07,552] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:42:07,552] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:43:10,589] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,123.30 (-0.6%)
+[2026-05-12 00:43:13,640] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:43:13,640] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:44:16,752] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,103.60 (-0.6%)
+[2026-05-12 00:44:16,755] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:44:16,756] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:45:21,945] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,102.50 (-0.6%)
+[2026-05-12 00:45:21,948] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:45:21,948] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:46:25,231] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,102.50 (-0.6%)
+[2026-05-12 00:46:25,234] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:46:25,234] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:47:28,259] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,102.50 (-0.6%)
+[2026-05-12 00:47:28,262] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:47:28,262] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:48:31,501] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,083.00 (-0.6%)
+[2026-05-12 00:48:31,504] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:48:31,505] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:49:34,525] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,089.80 (-0.6%)
+[2026-05-12 00:49:34,528] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:49:34,529] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:50:37,525] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,092.90 (-0.6%)
+[2026-05-12 00:50:37,528] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:50:37,528] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:51:40,602] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,092.90 (-0.6%)
+[2026-05-12 00:51:40,606] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:51:40,607] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:52:44,346] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,083.10 (-0.6%)
+[2026-05-12 00:52:44,350] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:52:44,350] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:53:47,747] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,083.10 (-0.6%)
+[2026-05-12 00:53:47,750] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:53:47,750] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:54:50,801] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,083.10 (-0.6%)
+[2026-05-12 00:54:50,804] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:54:50,805] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:55:53,808] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,086.90 (-0.6%)
+[2026-05-12 00:55:53,812] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:55:53,812] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:56:57,123] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,086.90 (-0.6%)
+[2026-05-12 00:56:57,126] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:56:57,127] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:58:00,188] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,087.50 (-0.6%)
+[2026-05-12 00:58:00,191] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:58:00,191] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 00:59:03,483] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,084.90 (-0.6%)
+[2026-05-12 00:59:03,487] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 00:59:03,487] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:00:06,525] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,091.40 (+0.0%)
+[2026-05-12 01:00:06,526] [32mINFO    [0m app.portfolio.portfolio_manager — New trading day — resetting daily P&L (was £+0.00)
+[2026-05-12 01:00:06,528] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:00:07,050] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:01:10,410] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,059.90 (-0.0%)
+[2026-05-12 01:01:10,413] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:01:10,413] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:02:14,125] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,059.90 (-0.0%)
+[2026-05-12 01:02:14,128] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:02:14,128] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:03:17,125] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,073.50 (-0.0%)
+[2026-05-12 01:03:17,128] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:03:17,128] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:04:20,148] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,073.50 (-0.0%)
+[2026-05-12 01:04:20,151] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:04:20,152] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:05:23,157] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,073.50 (-0.0%)
+[2026-05-12 01:05:23,160] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:05:23,161] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:06:28,444] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,070.80 (-0.0%)
+[2026-05-12 01:06:28,448] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:06:28,448] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:07:31,436] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,070.80 (-0.0%)
+[2026-05-12 01:07:31,439] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:07:31,439] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:08:34,412] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,070.80 (-0.0%)
+[2026-05-12 01:08:34,414] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:08:34,415] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:09:37,410] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,053.10 (-0.0%)
+[2026-05-12 01:09:37,412] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:09:37,413] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:10:40,388] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,053.10 (-0.0%)
+[2026-05-12 01:10:40,391] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:10:40,392] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:11:43,359] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,053.10 (-0.0%)
+[2026-05-12 01:11:43,362] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:11:43,362] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:12:46,370] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,040.00 (-0.1%)
+[2026-05-12 01:12:46,373] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:12:46,373] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:13:49,323] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,018.30 (-0.1%)
+[2026-05-12 01:13:49,326] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:13:49,326] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:14:52,277] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,001.80 (-0.1%)
+[2026-05-12 01:14:52,280] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:14:52,281] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:15:55,285] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,955.80 (-0.2%)
+[2026-05-12 01:15:55,289] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:15:55,289] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:16:58,547] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,989.40 (-0.1%)
+[2026-05-12 01:16:58,550] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:16:58,551] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:18:01,574] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,989.40 (-0.1%)
+[2026-05-12 01:18:01,578] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:18:01,578] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:19:04,547] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,014.70 (-0.1%)
+[2026-05-12 01:19:04,550] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:19:04,550] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:20:07,497] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,014.70 (-0.1%)
+[2026-05-12 01:20:07,500] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:20:07,500] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:21:10,519] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,980.40 (-0.2%)
+[2026-05-12 01:21:10,522] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:21:10,522] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:22:13,503] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,964.70 (-0.2%)
+[2026-05-12 01:22:13,506] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:22:13,507] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:23:16,462] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,961.20 (-0.2%)
+[2026-05-12 01:23:16,465] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:23:16,466] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:24:21,759] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,961.20 (-0.2%)
+[2026-05-12 01:24:21,762] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:24:21,763] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:25:24,800] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,931.80 (-0.2%)
+[2026-05-12 01:25:24,804] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:25:24,804] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:26:27,769] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,941.90 (-0.2%)
+[2026-05-12 01:26:27,772] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:26:27,773] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:27:30,812] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,946.70 (-0.2%)
+[2026-05-12 01:27:30,815] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:27:30,815] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:28:33,912] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,946.70 (-0.2%)
+[2026-05-12 01:28:33,915] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:28:33,915] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:29:36,934] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,946.70 (-0.2%)
+[2026-05-12 01:29:36,937] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:29:36,938] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:30:39,897] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,955.70 (-0.2%)
+[2026-05-12 01:30:39,900] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:30:39,900] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:31:42,950] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,955.70 (-0.2%)
+[2026-05-12 01:31:42,953] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:31:42,953] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:32:46,234] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,955.70 (-0.2%)
+[2026-05-12 01:32:46,237] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:32:46,238] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:33:49,849] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,973.30 (-0.2%)
+[2026-05-12 01:33:49,852] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:33:49,853] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:34:52,850] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,973.30 (-0.2%)
+[2026-05-12 01:34:52,853] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:34:52,853] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:35:57,814] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,972.90 (-0.2%)
+[2026-05-12 01:35:57,817] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:35:57,817] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:37:00,882] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,937.70 (-0.2%)
+[2026-05-12 01:37:00,885] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:37:00,885] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:38:03,902] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,935.90 (-0.2%)
+[2026-05-12 01:38:03,905] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:38:03,905] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:39:07,105] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,935.90 (-0.2%)
+[2026-05-12 01:39:10,109] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:39:10,110] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:40:13,110] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,935.90 (-0.2%)
+[2026-05-12 01:40:13,113] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:40:13,113] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:41:16,131] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,958.70 (-0.2%)
+[2026-05-12 01:41:16,134] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:41:16,134] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:42:19,092] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,956.20 (-0.2%)
+[2026-05-12 01:42:19,096] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:42:19,096] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:43:22,461] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,956.20 (-0.2%)
+[2026-05-12 01:43:22,464] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:43:22,464] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:44:27,654] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,956.20 (-0.2%)
+[2026-05-12 01:44:27,658] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:44:27,658] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:45:30,652] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,915.10 (-0.3%)
+[2026-05-12 01:45:30,656] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:45:30,657] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:46:33,675] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,915.10 (-0.3%)
+[2026-05-12 01:46:33,679] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:46:33,679] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:47:36,623] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,915.10 (-0.3%)
+[2026-05-12 01:47:36,626] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:47:36,626] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:48:39,701] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,949.70 (-0.2%)
+[2026-05-12 01:48:39,704] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:48:39,705] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:49:42,760] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,949.70 (-0.2%)
+[2026-05-12 01:49:42,763] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:49:42,764] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:50:45,766] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,966.50 (-0.2%)
+[2026-05-12 01:50:45,768] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:50:45,769] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:51:48,737] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,966.50 (-0.2%)
+[2026-05-12 01:51:48,741] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:51:48,741] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:52:51,767] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,959.10 (-0.2%)
+[2026-05-12 01:52:51,770] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:52:51,771] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:53:54,759] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,980.50 (-0.2%)
+[2026-05-12 01:53:54,762] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:53:54,763] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:54:57,726] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,979.80 (-0.2%)
+[2026-05-12 01:54:57,729] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:54:57,729] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:56:00,689] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,979.80 (-0.2%)
+[2026-05-12 01:56:00,692] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:56:00,692] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:57:03,733] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,979.80 (-0.2%)
+[2026-05-12 01:57:03,736] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:57:03,737] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:58:06,723] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,972.30 (-0.2%)
+[2026-05-12 01:58:06,726] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:58:06,726] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 01:59:10,247] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,966.70 (-0.2%)
+[2026-05-12 01:59:10,250] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 01:59:10,250] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:00:13,240] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,977.20 (-0.2%)
+[2026-05-12 02:00:13,243] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:00:13,244] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:01:16,356] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,977.20 (-0.2%)
+[2026-05-12 02:01:16,359] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:01:16,359] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:02:19,385] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,020.30 (-0.1%)
+[2026-05-12 02:02:19,388] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:02:19,388] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:03:22,384] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,020.30 (-0.1%)
+[2026-05-12 02:03:22,387] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:03:22,387] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:04:25,419] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£60,013.30 (-0.1%)
+[2026-05-12 02:04:25,422] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:04:25,423] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:05:28,485] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,940.50 (-0.2%)
+[2026-05-12 02:05:28,488] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:05:28,489] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:06:31,508] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,940.50 (-0.2%)
+[2026-05-12 02:06:31,511] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:06:31,512] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:07:34,537] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,940.50 (-0.2%)
+[2026-05-12 02:07:34,540] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:07:34,541] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:08:37,595] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,872.50 (-0.3%)
+[2026-05-12 02:08:37,598] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:08:37,598] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:09:40,857] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,872.50 (-0.3%)
+[2026-05-12 02:09:40,860] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:09:40,861] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:10:43,861] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,872.50 (-0.3%)
+[2026-05-12 02:10:43,864] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:10:43,864] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:11:46,937] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,872.50 (-0.3%)
+[2026-05-12 02:11:46,940] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:11:46,941] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:12:50,180] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,888.60 (-0.3%)
+[2026-05-12 02:12:50,183] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:12:50,184] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:13:53,165] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,888.60 (-0.3%)
+[2026-05-12 02:13:53,168] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:13:53,169] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:14:56,187] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,888.60 (-0.3%)
+[2026-05-12 02:14:56,190] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:14:56,191] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:15:59,170] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,865.50 (-0.4%)
+[2026-05-12 02:15:59,173] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:15:59,174] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:17:02,166] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,800.10 (-0.5%)
+[2026-05-12 02:17:02,169] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:17:02,169] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:18:05,203] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,853.40 (-0.4%)
+[2026-05-12 02:18:05,207] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:18:05,207] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:19:08,172] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,853.40 (-0.4%)
+[2026-05-12 02:19:08,175] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:19:08,175] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:20:11,186] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,853.40 (-0.4%)
+[2026-05-12 02:20:11,189] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:20:11,189] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:21:14,160] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,853.40 (-0.4%)
+[2026-05-12 02:21:14,164] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:21:14,164] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:22:17,121] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,853.40 (-0.4%)
+[2026-05-12 02:22:17,124] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:22:17,125] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:23:20,188] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,801.90 (-0.5%)
+[2026-05-12 02:23:20,191] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:23:20,191] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:24:23,245] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,817.30 (-0.4%)
+[2026-05-12 02:24:23,248] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:24:23,249] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:25:26,284] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,899.10 (-0.3%)
+[2026-05-12 02:25:26,287] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:25:26,287] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:26:29,359] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,899.10 (-0.3%)
+[2026-05-12 02:26:29,362] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:26:29,362] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:27:32,361] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,892.80 (-0.3%)
+[2026-05-12 02:27:32,365] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:27:32,365] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:28:35,385] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,873.60 (-0.3%)
+[2026-05-12 02:28:35,388] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:28:35,388] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:29:38,328] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,865.60 (-0.4%)
+[2026-05-12 02:29:38,331] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:29:38,331] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:30:41,327] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,842.30 (-0.4%)
+[2026-05-12 02:30:41,330] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:30:41,330] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:31:44,311] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,842.30 (-0.4%)
+[2026-05-12 02:31:44,314] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:31:44,315] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:32:47,391] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,831.00 (-0.4%)
+[2026-05-12 02:32:47,394] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:32:47,394] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:33:50,343] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,770.90 (-0.5%)
+[2026-05-12 02:33:50,346] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:33:50,346] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:34:53,292] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,704.90 (-0.6%)
+[2026-05-12 02:34:56,264] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:34:56,264] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:35:59,264] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,650.00 (-0.7%)
+[2026-05-12 02:35:59,267] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:35:59,267] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:37:02,247] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,577.20 (-0.8%)
+[2026-05-12 02:37:02,250] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:37:02,251] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:38:05,266] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,548.50 (-0.9%)
+[2026-05-12 02:38:05,269] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:38:05,270] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:39:08,234] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,517.80 (-0.9%)
+[2026-05-12 02:39:08,237] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:39:08,237] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:40:11,201] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,494.20 (-1.0%)
+[2026-05-12 02:40:11,204] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:40:11,205] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:41:14,164] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,459.60 (-1.0%)
+[2026-05-12 02:41:14,174] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:41:14,174] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:42:17,132] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,459.60 (-1.0%)
+[2026-05-12 02:42:17,135] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:42:17,136] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:43:20,105] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,514.50 (-0.9%)
+[2026-05-12 02:43:20,109] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:43:20,110] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:44:23,061] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,579.10 (-0.8%)
+[2026-05-12 02:44:23,064] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:44:23,065] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:45:26,024] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,629.30 (-0.7%)
+[2026-05-12 02:45:26,027] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:45:26,028] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:46:28,957] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,649.00 (-0.7%)
+[2026-05-12 02:46:28,959] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:46:28,960] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:47:31,900] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,655.60 (-0.7%)
+[2026-05-12 02:47:31,903] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:47:31,904] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:48:34,862] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,655.60 (-0.7%)
+[2026-05-12 02:48:34,865] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:48:34,865] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:49:37,833] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,701.70 (-0.6%)
+[2026-05-12 02:49:37,836] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:49:37,836] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:50:40,810] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,740.70 (-0.6%)
+[2026-05-12 02:50:40,813] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:50:40,813] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:51:43,771] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.50 (-0.5%)
+[2026-05-12 02:51:43,774] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:51:43,774] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:52:46,708] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,787.50 (-0.5%)
+[2026-05-12 02:52:46,712] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:52:46,712] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:53:49,661] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,777.90 (-0.5%)
+[2026-05-12 02:53:49,664] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:53:49,664] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:54:52,628] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,777.90 (-0.5%)
+[2026-05-12 02:54:52,632] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:54:52,632] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:55:55,614] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,777.90 (-0.5%)
+[2026-05-12 02:55:55,617] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:55:55,618] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:56:58,560] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,768.60 (-0.5%)
+[2026-05-12 02:56:58,563] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:56:58,564] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:58:01,585] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,768.60 (-0.5%)
+[2026-05-12 02:58:01,588] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:58:01,589] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 02:59:04,568] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,768.60 (-0.5%)
+[2026-05-12 02:59:04,571] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 02:59:04,571] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:00:07,530] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,742.50 (-0.6%)
+[2026-05-12 03:00:07,533] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:00:07,534] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:01:10,507] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,768.20 (-0.5%)
+[2026-05-12 03:01:10,510] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:01:10,510] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:02:13,445] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,775.30 (-0.5%)
+[2026-05-12 03:02:13,447] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:02:13,448] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:03:16,404] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,778.00 (-0.5%)
+[2026-05-12 03:03:16,407] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:03:16,408] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:04:19,352] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,778.00 (-0.5%)
+[2026-05-12 03:04:19,355] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:04:19,355] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:05:22,326] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,778.00 (-0.5%)
+[2026-05-12 03:05:22,329] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:05:22,329] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:06:25,276] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,778.00 (-0.5%)
+[2026-05-12 03:06:25,279] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:06:25,279] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:07:28,247] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,778.00 (-0.5%)
+[2026-05-12 03:07:28,250] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:07:28,250] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:08:31,215] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,778.00 (-0.5%)
+[2026-05-12 03:08:31,218] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:08:31,219] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:09:34,151] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,778.00 (-0.5%)
+[2026-05-12 03:09:34,154] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:09:34,155] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:10:37,113] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,778.00 (-0.5%)
+[2026-05-12 03:10:37,116] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:10:37,117] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:11:40,057] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,778.00 (-0.5%)
+[2026-05-12 03:11:40,060] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:11:40,061] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:12:43,008] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,816.80 (-0.4%)
+[2026-05-12 03:12:43,011] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:12:43,011] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:13:47,928] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,816.80 (-0.4%)
+[2026-05-12 03:13:47,931] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:13:47,931] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:14:50,922] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,825.40 (-0.4%)
+[2026-05-12 03:14:50,925] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:14:50,925] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:15:54,137] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,820.60 (-0.4%)
+[2026-05-12 03:15:54,141] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:15:54,141] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:16:57,090] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,774.20 (-0.5%)
+[2026-05-12 03:16:57,092] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:16:57,093] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:18:00,043] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,783.00 (-0.5%)
+[2026-05-12 03:18:00,047] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:18:00,047] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:19:03,012] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,758.90 (-0.5%)
+[2026-05-12 03:19:03,015] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:19:03,015] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:20:05,978] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,758.90 (-0.5%)
+[2026-05-12 03:20:05,981] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:20:05,981] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:21:08,976] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,758.90 (-0.5%)
+[2026-05-12 03:21:08,979] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:21:08,979] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:22:11,965] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,718.30 (-0.6%)
+[2026-05-12 03:22:11,968] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:22:11,969] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:23:14,923] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,718.30 (-0.6%)
+[2026-05-12 03:23:14,926] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:23:14,926] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:24:17,862] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,718.30 (-0.6%)
+[2026-05-12 03:24:17,865] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:24:17,865] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:25:20,803] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,718.30 (-0.6%)
+[2026-05-12 03:25:20,806] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:25:20,807] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:26:23,767] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,718.30 (-0.6%)
+[2026-05-12 03:26:23,770] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:26:23,771] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:27:26,730] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,781.20 (-0.5%)
+[2026-05-12 03:27:26,733] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:27:26,734] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:28:29,686] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,774.40 (-0.5%)
+[2026-05-12 03:28:29,689] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:28:29,689] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:29:32,661] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,774.40 (-0.5%)
+[2026-05-12 03:29:32,664] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:29:32,664] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:30:35,605] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,787.60 (-0.5%)
+[2026-05-12 03:30:38,574] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:30:38,574] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:31:41,529] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,768.00 (-0.5%)
+[2026-05-12 03:31:41,533] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:31:41,534] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:32:44,474] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,768.00 (-0.5%)
+[2026-05-12 03:32:44,478] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:32:44,478] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:33:47,421] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,789.70 (-0.5%)
+[2026-05-12 03:33:47,424] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:33:47,424] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:34:50,392] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,789.70 (-0.5%)
+[2026-05-12 03:34:50,395] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:34:50,395] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:35:53,331] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,789.70 (-0.5%)
+[2026-05-12 03:35:53,334] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:35:53,335] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:36:56,254] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,789.70 (-0.5%)
+[2026-05-12 03:36:56,257] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:36:56,258] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:37:59,254] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,789.70 (-0.5%)
+[2026-05-12 03:37:59,257] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:37:59,257] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:39:02,204] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,789.70 (-0.5%)
+[2026-05-12 03:39:02,207] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:39:02,207] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:40:05,138] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,789.70 (-0.5%)
+[2026-05-12 03:40:05,142] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:40:05,142] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:41:08,113] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,789.70 (-0.5%)
+[2026-05-12 03:41:08,116] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:41:08,116] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:42:11,131] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,789.70 (-0.5%)
+[2026-05-12 03:42:11,134] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:42:11,134] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:43:14,073] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,789.70 (-0.5%)
+[2026-05-12 03:43:14,076] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:43:14,077] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:44:17,067] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,789.70 (-0.5%)
+[2026-05-12 03:44:17,070] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:44:17,070] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:45:20,057] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,699.90 (-0.6%)
+[2026-05-12 03:45:20,060] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:45:20,060] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:46:23,075] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,700.00 (-0.6%)
+[2026-05-12 03:46:23,078] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:46:23,078] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:47:26,031] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,700.00 (-0.6%)
+[2026-05-12 03:47:26,034] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:47:26,034] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:48:29,020] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,720.40 (-0.6%)
+[2026-05-12 03:48:29,023] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:48:29,024] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:49:31,956] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,720.30 (-0.6%)
+[2026-05-12 03:49:31,959] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:49:31,960] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:50:34,917] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,720.30 (-0.6%)
+[2026-05-12 03:50:34,920] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:50:34,920] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:51:37,843] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,720.30 (-0.6%)
+[2026-05-12 03:51:37,846] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:51:37,846] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:52:41,042] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,720.30 (-0.6%)
+[2026-05-12 03:52:41,045] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:52:41,045] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:53:44,007] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,720.30 (-0.6%)
+[2026-05-12 03:53:44,010] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:53:44,010] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:54:46,946] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,763.40 (-0.5%)
+[2026-05-12 03:54:46,950] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:54:46,950] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:55:49,919] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,763.40 (-0.5%)
+[2026-05-12 03:55:49,922] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:55:49,922] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:56:52,877] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,763.40 (-0.5%)
+[2026-05-12 03:56:52,880] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:56:52,880] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:57:55,819] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,765.50 (-0.5%)
+[2026-05-12 03:57:55,821] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:57:55,822] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 03:58:58,768] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,765.50 (-0.5%)
+[2026-05-12 03:58:58,771] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 03:58:58,772] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:00:01,723] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,778.00 (-0.5%)
+[2026-05-12 04:00:01,725] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:00:01,726] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:01:04,660] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,765.40 (-0.5%)
+[2026-05-12 04:01:04,663] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:01:04,663] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:02:07,639] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,799.30 (-0.5%)
+[2026-05-12 04:02:07,642] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:02:07,642] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:03:10,607] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,795.50 (-0.5%)
+[2026-05-12 04:03:10,610] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:03:10,611] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:04:13,565] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,795.50 (-0.5%)
+[2026-05-12 04:04:13,568] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:04:13,569] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:05:16,614] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,765.40 (-0.5%)
+[2026-05-12 04:05:16,617] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:05:16,617] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:06:19,610] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,765.40 (-0.5%)
+[2026-05-12 04:06:19,613] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:06:19,613] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:07:22,567] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,775.50 (-0.5%)
+[2026-05-12 04:07:22,570] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:07:22,570] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:08:25,515] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,775.50 (-0.5%)
+[2026-05-12 04:08:25,518] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:08:25,518] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:09:28,499] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,790.20 (-0.5%)
+[2026-05-12 04:09:28,502] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:09:28,502] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:10:31,446] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.80 (-0.5%)
+[2026-05-12 04:10:31,450] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:10:31,450] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:11:34,405] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.70 (-0.5%)
+[2026-05-12 04:11:34,408] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:11:34,408] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:12:37,399] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,757.00 (-0.5%)
+[2026-05-12 04:12:37,402] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:12:37,402] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:13:40,568] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,757.00 (-0.5%)
+[2026-05-12 04:13:40,571] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:13:40,571] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:14:43,496] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,754.30 (-0.5%)
+[2026-05-12 04:14:43,499] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:14:43,499] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:15:46,496] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,754.30 (-0.5%)
+[2026-05-12 04:15:46,499] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:15:46,499] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:16:49,436] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,754.30 (-0.5%)
+[2026-05-12 04:16:49,439] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:16:49,439] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:17:52,400] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,765.10 (-0.5%)
+[2026-05-12 04:17:52,403] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:17:52,404] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:18:55,386] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,765.10 (-0.5%)
+[2026-05-12 04:18:55,389] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:18:55,389] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:19:58,324] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,765.10 (-0.5%)
+[2026-05-12 04:19:58,327] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:19:58,328] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:21:01,286] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,756.50 (-0.5%)
+[2026-05-12 04:21:01,289] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:21:01,289] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:22:04,240] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,756.50 (-0.5%)
+[2026-05-12 04:22:04,243] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:22:04,244] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:23:07,203] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.40 (-0.5%)
+[2026-05-12 04:23:07,206] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:23:07,207] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:24:10,168] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.40 (-0.5%)
+[2026-05-12 04:24:10,171] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:24:10,172] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:25:13,145] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.10 (-0.5%)
+[2026-05-12 04:25:13,148] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:25:13,149] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:26:16,189] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.10 (-0.5%)
+[2026-05-12 04:26:19,151] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:26:19,151] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:27:22,103] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.10 (-0.5%)
+[2026-05-12 04:27:22,106] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:27:22,106] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:28:25,066] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.10 (-0.5%)
+[2026-05-12 04:28:25,070] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:28:25,070] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:29:28,020] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.10 (-0.5%)
+[2026-05-12 04:29:28,023] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:29:28,023] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:30:31,028] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.10 (-0.5%)
+[2026-05-12 04:30:31,031] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:30:31,032] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:31:34,061] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.10 (-0.5%)
+[2026-05-12 04:31:34,065] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:31:34,065] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:32:37,020] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.10 (-0.5%)
+[2026-05-12 04:32:37,023] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:32:37,024] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:33:40,400] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.10 (-0.5%)
+[2026-05-12 04:33:40,403] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:33:40,404] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:34:43,365] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.10 (-0.5%)
+[2026-05-12 04:34:43,368] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:34:43,369] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:35:46,311] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,748.10 (-0.5%)
+[2026-05-12 04:35:46,314] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:35:46,315] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:36:49,285] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,747.00 (-0.6%)
+[2026-05-12 04:36:49,287] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:36:49,288] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:37:52,237] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,747.00 (-0.6%)
+[2026-05-12 04:37:52,240] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:37:52,240] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:38:55,214] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,747.00 (-0.6%)
+[2026-05-12 04:38:55,217] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:38:55,217] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:39:58,217] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,747.00 (-0.6%)
+[2026-05-12 04:39:58,220] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:39:58,220] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:41:01,152] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,747.00 (-0.6%)
+[2026-05-12 04:41:01,155] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:41:01,156] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:42:04,125] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,747.00 (-0.6%)
+[2026-05-12 04:42:04,128] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:42:04,129] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:43:07,103] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,747.00 (-0.6%)
+[2026-05-12 04:43:07,106] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:43:07,106] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:44:10,096] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,747.00 (-0.6%)
+[2026-05-12 04:44:10,099] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:44:10,099] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:45:13,058] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,749.00 (-0.5%)
+[2026-05-12 04:45:13,062] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:45:13,062] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:46:16,018] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,731.10 (-0.6%)
+[2026-05-12 04:46:16,022] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:46:16,022] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:47:18,968] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,700.40 (-0.6%)
+[2026-05-12 04:47:18,971] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:47:18,972] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:48:21,913] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,689.90 (-0.6%)
+[2026-05-12 04:48:21,917] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:48:21,917] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:49:24,894] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,689.90 (-0.6%)
+[2026-05-12 04:49:24,898] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:49:24,898] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:50:27,855] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,682.00 (-0.7%)
+[2026-05-12 04:50:27,858] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:50:27,859] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:51:30,789] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,647.40 (-0.7%)
+[2026-05-12 04:51:30,792] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:51:30,793] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:52:33,805] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,647.40 (-0.7%)
+[2026-05-12 04:52:33,808] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:52:33,808] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:53:36,785] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,647.40 (-0.7%)
+[2026-05-12 04:53:36,788] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:53:36,788] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:54:39,735] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,647.40 (-0.7%)
+[2026-05-12 04:54:39,738] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:54:39,739] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:55:42,699] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,647.40 (-0.7%)
+[2026-05-12 04:55:42,702] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:55:42,702] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:56:45,643] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,647.40 (-0.7%)
+[2026-05-12 04:56:45,646] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:56:45,647] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:57:48,578] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,649.40 (-0.7%)
+[2026-05-12 04:57:48,582] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:57:48,582] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:58:51,551] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,649.40 (-0.7%)
+[2026-05-12 04:58:51,554] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:58:51,554] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 04:59:54,484] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,649.40 (-0.7%)
+[2026-05-12 04:59:54,487] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 04:59:54,488] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:00:57,435] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,647.40 (-0.7%)
+[2026-05-12 05:00:57,438] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:00:57,438] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:02:00,440] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,648.50 (-0.7%)
+[2026-05-12 05:02:00,444] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:02:00,444] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:03:03,371] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,648.50 (-0.7%)
+[2026-05-12 05:03:03,374] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:03:03,374] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:04:06,294] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,647.40 (-0.7%)
+[2026-05-12 05:04:06,297] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:04:06,297] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:05:09,257] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,640.80 (-0.7%)
+[2026-05-12 05:05:09,260] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:05:09,260] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:06:12,203] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,640.80 (-0.7%)
+[2026-05-12 05:06:12,206] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:06:12,207] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:07:15,161] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,661.80 (-0.7%)
+[2026-05-12 05:07:15,164] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:07:15,165] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:08:18,139] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,661.80 (-0.7%)
+[2026-05-12 05:08:18,142] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:08:18,142] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:09:21,091] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,660.70 (-0.7%)
+[2026-05-12 05:09:21,094] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:09:21,094] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:10:24,071] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,660.70 (-0.7%)
+[2026-05-12 05:10:24,074] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:10:24,075] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:11:27,066] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,650.80 (-0.7%)
+[2026-05-12 05:11:27,069] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:11:27,070] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:12:30,041] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,650.80 (-0.7%)
+[2026-05-12 05:12:30,044] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:12:30,045] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:13:33,002] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,650.80 (-0.7%)
+[2026-05-12 05:13:33,006] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:13:33,006] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:14:36,007] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,650.80 (-0.7%)
+[2026-05-12 05:14:36,010] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:14:36,010] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:15:38,947] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,650.80 (-0.7%)
+[2026-05-12 05:15:38,950] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:15:38,951] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:16:41,922] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,650.80 (-0.7%)
+[2026-05-12 05:16:41,924] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:16:41,925] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:17:44,906] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,725.70 (-0.6%)
+[2026-05-12 05:17:44,909] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:17:44,910] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:18:47,963] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,733.90 (-0.6%)
+[2026-05-12 05:18:47,966] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:18:47,966] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:19:50,910] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,733.90 (-0.6%)
+[2026-05-12 05:19:50,913] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:19:50,913] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:20:53,886] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,733.90 (-0.6%)
+[2026-05-12 05:20:53,889] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:20:53,889] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:21:56,839] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,733.90 (-0.6%)
+[2026-05-12 05:21:59,806] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:21:59,807] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:23:02,810] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,753.60 (-0.5%)
+[2026-05-12 05:23:02,814] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:23:02,814] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:24:05,767] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,753.60 (-0.5%)
+[2026-05-12 05:24:05,770] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:24:05,770] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:25:08,697] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,753.60 (-0.5%)
+[2026-05-12 05:25:08,700] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:25:08,701] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:26:11,688] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,753.60 (-0.5%)
+[2026-05-12 05:26:11,691] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:26:11,691] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:27:14,654] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,753.60 (-0.5%)
+[2026-05-12 05:27:14,657] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:27:14,657] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:28:17,614] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,753.60 (-0.5%)
+[2026-05-12 05:28:17,617] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:28:17,617] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:29:20,584] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,785.50 (-0.5%)
+[2026-05-12 05:29:20,587] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:29:20,587] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:30:23,538] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,785.50 (-0.5%)
+[2026-05-12 05:30:23,541] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:30:23,541] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:31:26,508] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,785.50 (-0.5%)
+[2026-05-12 05:31:26,512] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:31:26,512] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:32:29,474] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,785.50 (-0.5%)
+[2026-05-12 05:32:29,477] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:32:29,477] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:33:32,463] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,779.20 (-0.5%)
+[2026-05-12 05:33:32,466] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:33:32,466] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:34:35,404] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,779.20 (-0.5%)
+[2026-05-12 05:34:35,407] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:34:35,407] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:35:38,361] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,779.20 (-0.5%)
+[2026-05-12 05:35:38,364] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:35:38,364] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:36:41,303] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,779.20 (-0.5%)
+[2026-05-12 05:36:41,306] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:36:41,306] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:37:44,302] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,779.20 (-0.5%)
+[2026-05-12 05:37:44,305] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:37:44,305] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:38:47,301] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,779.20 (-0.5%)
+[2026-05-12 05:38:47,304] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:38:47,304] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:39:50,301] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,802.70 (-0.5%)
+[2026-05-12 05:39:50,304] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:39:50,305] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:40:53,244] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,814.90 (-0.4%)
+[2026-05-12 05:40:53,247] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:40:53,247] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:41:56,288] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,806.30 (-0.5%)
+[2026-05-12 05:41:56,291] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:41:56,292] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:42:59,240] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,806.30 (-0.5%)
+[2026-05-12 05:42:59,243] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:42:59,243] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:44:02,183] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,806.30 (-0.5%)
+[2026-05-12 05:44:02,186] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:44:02,186] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:45:05,162] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,806.30 (-0.5%)
+[2026-05-12 05:45:05,165] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:45:05,166] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:46:08,099] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,813.60 (-0.4%)
+[2026-05-12 05:46:08,102] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:46:08,103] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:47:11,065] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,813.60 (-0.4%)
+[2026-05-12 05:47:11,068] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:47:11,069] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:48:14,024] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,813.60 (-0.4%)
+[2026-05-12 05:48:14,027] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:48:14,027] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:49:16,976] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,813.60 (-0.4%)
+[2026-05-12 05:49:16,979] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:49:16,980] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:50:19,931] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,827.90 (-0.4%)
+[2026-05-12 05:50:19,934] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:50:19,935] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:51:22,891] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,827.90 (-0.4%)
+[2026-05-12 05:51:22,894] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:51:22,894] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:52:25,835] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,821.80 (-0.4%)
+[2026-05-12 05:52:25,838] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:52:25,838] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:53:28,814] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,806.20 (-0.5%)
+[2026-05-12 05:53:28,817] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:53:28,818] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:54:31,825] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,806.20 (-0.5%)
+[2026-05-12 05:54:31,828] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:54:31,829] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:55:34,769] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.20 (-0.5%)
+[2026-05-12 05:55:34,772] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:55:34,773] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:56:37,741] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.20 (-0.5%)
+[2026-05-12 05:56:37,744] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:56:37,745] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:57:40,762] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,781.10 (-0.5%)
+[2026-05-12 05:57:40,765] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:57:40,766] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:58:43,732] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,781.10 (-0.5%)
+[2026-05-12 05:58:43,735] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:58:43,735] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 05:59:46,697] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,781.10 (-0.5%)
+[2026-05-12 05:59:46,700] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 05:59:46,700] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:00:49,669] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,778.70 (-0.5%)
+[2026-05-12 06:00:49,672] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:00:49,673] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:01:52,622] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,777.50 (-0.5%)
+[2026-05-12 06:01:52,625] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:01:52,625] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:02:55,561] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,800.90 (-0.5%)
+[2026-05-12 06:02:55,565] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:02:55,565] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:03:58,543] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,800.90 (-0.5%)
+[2026-05-12 06:03:58,546] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:03:58,546] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:05:01,496] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,800.90 (-0.5%)
+[2026-05-12 06:05:01,499] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:05:01,499] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:06:04,493] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,800.90 (-0.5%)
+[2026-05-12 06:06:04,496] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:06:04,497] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:07:07,448] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,812.70 (-0.4%)
+[2026-05-12 06:07:07,451] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:07:07,452] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:08:10,392] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,791.00 (-0.5%)
+[2026-05-12 06:08:10,395] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:08:10,395] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:09:13,346] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,791.10 (-0.5%)
+[2026-05-12 06:09:13,349] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:09:13,349] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:10:16,328] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,791.10 (-0.5%)
+[2026-05-12 06:10:16,331] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:10:16,331] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:11:19,291] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,794.20 (-0.5%)
+[2026-05-12 06:11:19,294] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:11:19,295] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:12:22,258] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,790.80 (-0.5%)
+[2026-05-12 06:12:22,261] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:12:22,261] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:13:25,235] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,790.80 (-0.5%)
+[2026-05-12 06:13:25,238] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:13:25,238] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:14:28,168] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,810.60 (-0.4%)
+[2026-05-12 06:14:28,171] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:14:28,171] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:15:31,130] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,811.20 (-0.4%)
+[2026-05-12 06:15:31,133] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:15:31,133] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:16:34,106] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,811.20 (-0.4%)
+[2026-05-12 06:16:34,109] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:16:34,109] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:17:37,151] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,811.20 (-0.4%)
+[2026-05-12 06:17:40,096] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:17:40,096] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:18:43,082] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,811.20 (-0.4%)
+[2026-05-12 06:18:43,086] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:18:43,086] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:19:46,037] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,849.30 (-0.4%)
+[2026-05-12 06:19:46,041] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:19:46,041] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:20:49,048] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,845.70 (-0.4%)
+[2026-05-12 06:20:49,051] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:20:49,052] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:21:52,026] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,828.70 (-0.4%)
+[2026-05-12 06:21:52,029] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:21:52,030] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:22:55,203] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,828.70 (-0.4%)
+[2026-05-12 06:22:55,206] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:22:55,206] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:23:58,265] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,828.70 (-0.4%)
+[2026-05-12 06:23:58,268] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:23:58,268] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:25:01,217] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,828.70 (-0.4%)
+[2026-05-12 06:25:01,220] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:25:01,220] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:26:04,194] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,828.70 (-0.4%)
+[2026-05-12 06:26:04,197] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:26:04,197] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:27:07,158] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,849.90 (-0.4%)
+[2026-05-12 06:27:07,161] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:27:07,162] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:28:10,135] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,849.90 (-0.4%)
+[2026-05-12 06:28:10,137] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:28:10,138] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:29:13,101] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,849.90 (-0.4%)
+[2026-05-12 06:29:13,104] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:29:13,104] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:30:16,057] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,850.00 (-0.4%)
+[2026-05-12 06:30:16,060] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:30:16,060] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:31:19,063] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,850.00 (-0.4%)
+[2026-05-12 06:31:19,066] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:31:19,066] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:32:22,040] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,875.80 (-0.3%)
+[2026-05-12 06:32:22,043] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:32:22,043] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:33:24,991] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,838.00 (-0.4%)
+[2026-05-12 06:33:24,994] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:33:24,994] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:34:27,978] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,838.00 (-0.4%)
+[2026-05-12 06:34:27,981] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:34:27,981] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:35:30,918] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,828.10 (-0.4%)
+[2026-05-12 06:35:30,933] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:35:30,933] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:36:33,900] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,828.10 (-0.4%)
+[2026-05-12 06:36:33,903] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:36:33,904] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:37:36,854] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,828.10 (-0.4%)
+[2026-05-12 06:37:36,857] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:37:36,857] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:38:39,798] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,828.10 (-0.4%)
+[2026-05-12 06:38:39,801] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:38:39,801] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:39:42,757] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,851.60 (-0.4%)
+[2026-05-12 06:39:42,760] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:39:42,760] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:40:45,717] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,851.60 (-0.4%)
+[2026-05-12 06:40:45,720] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:40:45,720] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:41:48,707] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,851.60 (-0.4%)
+[2026-05-12 06:41:48,710] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:41:48,711] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:42:51,718] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,848.20 (-0.4%)
+[2026-05-12 06:42:51,721] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:42:51,721] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:43:54,750] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,848.30 (-0.4%)
+[2026-05-12 06:43:54,759] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:43:54,759] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:44:57,749] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,848.20 (-0.4%)
+[2026-05-12 06:44:57,752] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:44:57,752] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:46:00,734] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,848.10 (-0.4%)
+[2026-05-12 06:46:00,737] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:46:00,738] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:47:03,726] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,848.10 (-0.4%)
+[2026-05-12 06:47:03,728] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:47:03,729] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:48:06,671] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,848.10 (-0.4%)
+[2026-05-12 06:48:06,674] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:48:06,674] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:49:09,628] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,846.50 (-0.4%)
+[2026-05-12 06:49:09,632] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:49:09,632] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:50:12,594] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,846.50 (-0.4%)
+[2026-05-12 06:50:12,597] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:50:12,598] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:51:15,560] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,846.50 (-0.4%)
+[2026-05-12 06:51:15,563] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:51:15,564] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:52:18,518] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,829.30 (-0.4%)
+[2026-05-12 06:52:18,521] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:52:18,521] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:53:21,514] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,845.20 (-0.4%)
+[2026-05-12 06:53:21,517] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:53:21,517] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:54:24,478] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,845.20 (-0.4%)
+[2026-05-12 06:54:24,481] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:54:24,482] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:55:27,423] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,848.30 (-0.4%)
+[2026-05-12 06:55:27,426] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:55:27,426] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:56:30,376] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,848.30 (-0.4%)
+[2026-05-12 06:56:30,379] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:56:30,379] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:57:33,353] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,848.30 (-0.4%)
+[2026-05-12 06:57:33,356] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:57:33,356] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:58:36,359] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,842.70 (-0.4%)
+[2026-05-12 06:58:36,362] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:58:36,362] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 06:59:39,323] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,844.30 (-0.4%)
+[2026-05-12 06:59:39,326] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 06:59:39,326] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:00:42,256] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,807.40 (-0.4%)
+[2026-05-12 07:00:42,259] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:00:42,259] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:01:45,256] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,805.80 (-0.5%)
+[2026-05-12 07:01:45,259] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:01:45,260] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:02:48,304] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,813.60 (-0.4%)
+[2026-05-12 07:02:48,307] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:02:48,307] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:03:51,290] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,842.80 (-0.4%)
+[2026-05-12 07:03:51,293] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:03:51,293] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:04:54,275] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,840.60 (-0.4%)
+[2026-05-12 07:04:54,278] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:04:54,278] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:05:57,263] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,840.60 (-0.4%)
+[2026-05-12 07:05:57,266] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:05:57,266] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:07:00,227] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,848.20 (-0.4%)
+[2026-05-12 07:07:00,230] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:07:00,230] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:08:03,170] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,848.20 (-0.4%)
+[2026-05-12 07:08:03,173] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:08:03,174] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:09:06,148] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,848.20 (-0.4%)
+[2026-05-12 07:09:06,151] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:09:06,151] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:10:09,145] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,848.20 (-0.4%)
+[2026-05-12 07:10:09,148] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:10:09,148] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:11:12,131] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,851.70 (-0.4%)
+[2026-05-12 07:11:12,134] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:11:12,135] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:12:15,104] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,851.70 (-0.4%)
+[2026-05-12 07:12:15,107] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:12:15,108] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:13:20,023] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,875.60 (-0.3%)
+[2026-05-12 07:13:22,964] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:13:22,965] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:14:25,956] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,875.60 (-0.3%)
+[2026-05-12 07:14:25,959] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:14:25,959] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:15:28,921] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,875.60 (-0.3%)
+[2026-05-12 07:15:28,924] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:15:28,925] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:16:31,861] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,877.30 (-0.3%)
+[2026-05-12 07:16:31,864] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:16:31,865] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:17:34,849] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,877.30 (-0.3%)
+[2026-05-12 07:17:34,852] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:17:34,852] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:18:37,779] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,877.30 (-0.3%)
+[2026-05-12 07:18:37,782] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:18:37,782] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:19:40,759] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,909.30 (-0.3%)
+[2026-05-12 07:19:40,762] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:19:40,763] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:20:43,714] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,917.70 (-0.3%)
+[2026-05-12 07:20:43,717] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:20:43,717] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:21:46,705] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,925.50 (-0.3%)
+[2026-05-12 07:21:46,708] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:21:46,709] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:22:49,726] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,918.90 (-0.3%)
+[2026-05-12 07:22:49,729] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:22:49,730] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:23:53,435] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,922.80 (-0.3%)
+[2026-05-12 07:23:53,438] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:23:53,438] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:24:56,496] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,902.90 (-0.3%)
+[2026-05-12 07:24:56,500] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:24:56,500] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:25:59,719] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,931.30 (-0.2%)
+[2026-05-12 07:25:59,722] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:25:59,723] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:27:02,702] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,928.90 (-0.2%)
+[2026-05-12 07:27:02,706] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:27:02,706] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:28:05,951] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,902.00 (-0.3%)
+[2026-05-12 07:28:05,954] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:28:05,954] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:29:08,983] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,895.00 (-0.3%)
+[2026-05-12 07:29:08,986] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:29:08,987] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:30:12,270] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,874.70 (-0.3%)
+[2026-05-12 07:30:12,272] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:30:12,272] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:31:15,526] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,874.70 (-0.3%)
+[2026-05-12 07:31:15,529] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:31:15,529] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:32:18,465] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,875.00 (-0.3%)
+[2026-05-12 07:32:18,468] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:32:18,468] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:33:21,764] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,875.00 (-0.3%)
+[2026-05-12 07:33:21,767] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:33:21,767] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:34:25,190] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,820.00 (-0.4%)
+[2026-05-12 07:34:25,193] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:34:25,193] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:35:28,746] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,820.00 (-0.4%)
+[2026-05-12 07:35:28,749] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:35:28,749] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:36:32,086] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,820.00 (-0.4%)
+[2026-05-12 07:36:32,089] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:36:32,090] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:37:35,092] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,849.20 (-0.4%)
+[2026-05-12 07:37:35,095] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:37:35,095] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:38:38,095] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,849.20 (-0.4%)
+[2026-05-12 07:38:38,099] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:38:38,099] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:39:41,059] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,849.20 (-0.4%)
+[2026-05-12 07:39:41,062] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:39:41,062] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:40:44,269] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,837.60 (-0.4%)
+[2026-05-12 07:40:44,272] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:40:44,272] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:41:47,239] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,819.50 (-0.4%)
+[2026-05-12 07:41:47,242] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:41:47,242] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:42:50,321] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,805.60 (-0.5%)
+[2026-05-12 07:42:50,323] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:42:50,324] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:43:53,365] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,805.60 (-0.5%)
+[2026-05-12 07:43:53,368] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:43:53,368] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:44:56,332] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,818.10 (-0.4%)
+[2026-05-12 07:44:56,335] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:44:56,335] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:45:59,279] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,817.30 (-0.4%)
+[2026-05-12 07:45:59,281] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:45:59,282] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:47:02,239] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,816.80 (-0.4%)
+[2026-05-12 07:47:02,242] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:47:02,242] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:48:05,178] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,816.80 (-0.4%)
+[2026-05-12 07:48:05,181] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:48:05,181] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:49:08,156] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,816.80 (-0.4%)
+[2026-05-12 07:49:08,159] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:49:08,160] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:50:11,150] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,816.80 (-0.4%)
+[2026-05-12 07:50:11,153] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:50:11,154] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:51:14,116] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,814.30 (-0.4%)
+[2026-05-12 07:51:14,119] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:51:14,119] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:52:17,105] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.30 (-0.5%)
+[2026-05-12 07:52:17,108] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:52:17,109] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:53:22,083] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.30 (-0.5%)
+[2026-05-12 07:53:22,086] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:53:22,086] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:54:25,011] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.30 (-0.5%)
+[2026-05-12 07:54:25,014] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:54:25,014] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:55:27,988] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.30 (-0.5%)
+[2026-05-12 07:55:27,991] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:55:27,991] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:56:30,956] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.30 (-0.5%)
+[2026-05-12 07:56:30,958] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:56:30,959] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:57:33,891] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.30 (-0.5%)
+[2026-05-12 07:57:33,894] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:57:33,895] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:58:36,866] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,799.80 (-0.5%)
+[2026-05-12 07:58:36,869] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:58:36,869] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 07:59:39,833] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,799.80 (-0.5%)
+[2026-05-12 07:59:39,836] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 07:59:39,837] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:00:42,798] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.90 (-0.5%)
+[2026-05-12 08:00:42,800] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:00:42,801] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:01:45,853] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,777.00 (-0.5%)
+[2026-05-12 08:01:45,856] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:01:45,857] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:02:48,821] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,741.80 (-0.6%)
+[2026-05-12 08:02:48,824] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:02:48,824] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:03:51,842] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,742.90 (-0.6%)
+[2026-05-12 08:03:51,845] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:03:51,846] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:04:54,824] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,739.70 (-0.6%)
+[2026-05-12 08:04:54,827] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:04:54,827] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:05:58,085] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,739.70 (-0.6%)
+[2026-05-12 08:05:58,087] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:05:58,088] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:07:01,025] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,749.50 (-0.5%)
+[2026-05-12 08:07:01,028] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:07:01,029] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:08:04,012] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,777.50 (-0.5%)
+[2026-05-12 08:08:04,015] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:08:04,015] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:09:06,965] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,804.70 (-0.5%)
+[2026-05-12 08:09:09,984] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:09:09,984] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:10:12,955] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.40 (-0.5%)
+[2026-05-12 08:10:12,958] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:10:12,958] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:11:15,923] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.40 (-0.5%)
+[2026-05-12 08:11:15,926] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:11:15,927] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:12:18,888] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,857.00 (-0.4%)
+[2026-05-12 08:12:18,891] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:12:18,892] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:13:21,874] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,860.00 (-0.4%)
+[2026-05-12 08:13:21,878] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:13:21,878] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:14:24,884] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,860.00 (-0.4%)
+[2026-05-12 08:14:24,888] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:14:24,888] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:15:27,848] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,771.50 (-0.5%)
+[2026-05-12 08:15:27,852] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:15:27,852] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:16:30,829] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,779.80 (-0.5%)
+[2026-05-12 08:16:30,832] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:16:30,833] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:17:33,801] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,814.40 (-0.4%)
+[2026-05-12 08:17:33,804] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:17:33,805] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:18:36,770] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,814.40 (-0.4%)
+[2026-05-12 08:18:36,773] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:18:36,774] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:19:39,747] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,823.90 (-0.4%)
+[2026-05-12 08:19:39,749] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:19:39,750] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:20:42,708] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,823.90 (-0.4%)
+[2026-05-12 08:20:42,710] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:20:42,710] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:21:45,653] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,823.90 (-0.4%)
+[2026-05-12 08:21:45,656] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:21:45,656] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:22:48,619] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,874.90 (-0.3%)
+[2026-05-12 08:22:48,622] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:22:48,622] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:23:51,561] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,854.50 (-0.4%)
+[2026-05-12 08:23:51,564] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:23:51,564] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:24:54,529] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,901.60 (-0.3%)
+[2026-05-12 08:24:54,532] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:24:54,532] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:25:57,493] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,909.60 (-0.3%)
+[2026-05-12 08:25:57,496] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:25:57,496] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:27:00,511] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,892.50 (-0.3%)
+[2026-05-12 08:27:00,514] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:27:00,514] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:28:03,469] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,888.10 (-0.3%)
+[2026-05-12 08:28:03,472] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:28:03,472] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:29:06,440] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,871.80 (-0.3%)
+[2026-05-12 08:29:06,443] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:29:06,443] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:30:09,406] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,843.80 (-0.4%)
+[2026-05-12 08:30:09,409] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:30:09,410] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:31:12,358] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,850.60 (-0.4%)
+[2026-05-12 08:31:12,361] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:31:12,362] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:32:15,329] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,856.70 (-0.4%)
+[2026-05-12 08:32:15,331] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:32:15,332] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:33:18,271] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,856.70 (-0.4%)
+[2026-05-12 08:33:18,274] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:33:18,274] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:34:21,277] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,903.80 (-0.3%)
+[2026-05-12 08:34:21,280] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:34:21,280] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:35:24,249] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,903.80 (-0.3%)
+[2026-05-12 08:35:24,252] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:35:24,252] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:36:27,185] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,873.00 (-0.3%)
+[2026-05-12 08:36:27,188] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:36:27,189] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:37:30,178] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,845.10 (-0.4%)
+[2026-05-12 08:37:30,181] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:37:30,181] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:38:33,126] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,844.30 (-0.4%)
+[2026-05-12 08:38:33,129] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:38:33,129] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:39:36,132] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,844.30 (-0.4%)
+[2026-05-12 08:39:36,135] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:39:36,136] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:40:39,100] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,825.10 (-0.4%)
+[2026-05-12 08:40:39,103] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:40:39,103] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:41:42,101] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,820.80 (-0.4%)
+[2026-05-12 08:41:42,104] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:41:42,105] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:42:45,076] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,820.80 (-0.4%)
+[2026-05-12 08:42:45,079] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:42:45,080] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:43:48,019] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,846.80 (-0.4%)
+[2026-05-12 08:43:48,022] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:43:48,022] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:44:50,979] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,846.80 (-0.4%)
+[2026-05-12 08:44:50,982] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:44:50,982] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:45:53,924] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,850.00 (-0.4%)
+[2026-05-12 08:45:53,928] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:45:53,928] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:46:56,939] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,803.20 (-0.5%)
+[2026-05-12 08:46:56,942] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:46:56,942] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:47:59,941] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,805.00 (-0.5%)
+[2026-05-12 08:47:59,944] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:47:59,945] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:49:02,936] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.60 (-0.5%)
+[2026-05-12 08:49:02,939] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:49:02,939] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:50:05,918] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,784.60 (-0.5%)
+[2026-05-12 08:50:05,921] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:50:05,921] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:51:08,901] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,844.70 (-0.4%)
+[2026-05-12 08:51:08,905] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:51:08,905] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:52:11,887] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,844.70 (-0.4%)
+[2026-05-12 08:52:11,890] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:52:11,890] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:53:14,990] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,844.70 (-0.4%)
+[2026-05-12 08:53:14,993] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:53:14,993] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:54:18,009] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,844.70 (-0.4%)
+[2026-05-12 08:54:18,012] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:54:18,012] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:55:20,957] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,851.80 (-0.4%)
+[2026-05-12 08:55:20,960] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:55:20,961] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:56:23,951] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,883.10 (-0.3%)
+[2026-05-12 08:56:23,954] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:56:23,955] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:57:26,937] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,883.10 (-0.3%)
+[2026-05-12 08:57:26,940] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:57:26,940] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:58:30,255] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,871.70 (-0.3%)
+[2026-05-12 08:58:30,259] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:58:30,259] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 08:59:33,212] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,871.70 (-0.3%)
+[2026-05-12 08:59:33,215] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 08:59:33,215] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 09:00:36,272] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,780.10 (-0.5%)
+[2026-05-12 09:00:36,275] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 09:00:36,275] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 09:01:39,249] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,841.80 (-0.4%)
+[2026-05-12 09:01:39,252] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 09:01:39,253] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 09:02:42,306] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,836.80 (-0.4%)
+[2026-05-12 09:02:42,309] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 09:02:42,310] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 09:03:45,345] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,826.10 (-0.4%)
+[2026-05-12 09:03:45,348] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 09:03:45,348] [32mINFO    [0m app.core.bot_runner — Sleeping 60s
+[2026-05-12 09:04:48,457] [32mINFO    [0m app.core.bot_runner — Prices: BTC/GBP=£59,843.70 (-0.4%)
+[2026-05-12 09:04:51,510] [32mINFO    [0m app.core.bot_runner — State written → data/bot_state.json
+[2026-05-12 09:04:51,510] [32mINFO    [0m app.core.bot_runner — Sleeping 60s

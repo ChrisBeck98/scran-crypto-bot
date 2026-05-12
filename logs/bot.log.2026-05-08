@@ -1,0 +1,203 @@
+[2026-05-08 15:43:46,668] [31mERROR   [0m asyncio — Task exception was never retrieved
+future: <Task finished name='Task-1' coro=<main() done, defined at C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\run.py:42> exception=KeyboardInterrupt()>
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\run.py", line 192, in <module>
+    asyncio.run(main())
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 203, in run
+    with Runner(debug=debug, loop_factory=loop_factory) as runner:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 63, in __exit__
+    self.close()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 71, in close
+    _cancel_all_tasks(loop)
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 215, in _cancel_all_tasks
+    loop.run_until_complete(tasks.gather(*to_cancel, return_exceptions=True))
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 706, in run_until_complete
+    self.run_forever()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 677, in run_forever
+    self._run_once()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 2057, in _run_once
+    handle._run()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\run.py", line 160, in main
+    await optimiser.run(
+    ...<7 lines>...
+    )
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\optimiser.py", line 300, in run
+    await asyncio.gather(*tasks)
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 706, in run_until_complete
+    self.run_forever()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 677, in run_forever
+    self._run_once()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 2057, in _run_once
+    handle._run()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\optimiser.py", line 262, in run_one
+    result = await self._runner.run_with_params(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\backtest_runner.py", line 224, in run_with_params
+    results = await self._engine.run(candles, config, symbol)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\replay_engine.py", line 348, in run
+    equity_curve.append((candle.timestamp, equity))
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 166, in _on_sigint
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+[2026-05-08 16:10:30,105] [31mERROR   [0m asyncio — Task exception was never retrieved
+future: <Task finished name='Task-1' coro=<main() done, defined at C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\run_autonomous.py:25> exception=KeyboardInterrupt()>
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\run_autonomous.py", line 156, in <module>
+    asyncio.run(main())
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 203, in run
+    with Runner(debug=debug, loop_factory=loop_factory) as runner:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 63, in __exit__
+    self.close()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 71, in close
+    _cancel_all_tasks(loop)
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 215, in _cancel_all_tasks
+    loop.run_until_complete(tasks.gather(*to_cancel, return_exceptions=True))
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 706, in run_until_complete
+    self.run_forever()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 677, in run_forever
+    self._run_once()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 2057, in _run_once
+    handle._run()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\run_autonomous.py", line 146, in main
+    state = await campaign.run()
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\autonomous_optimiser.py", line 257, in run
+    r1 = await self._run_round_1(symbol)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\autonomous_optimiser.py", line 163, in _run_round_1
+    results = await opt.optimise(
+              ^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\optimiser.py", line 202, in optimise
+    batch_results = await asyncio.gather(
+                    ^^^^^^^^^^^^^^^^^^^^^
+        *[self._run_single_replay(p, candles) for p in batch]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 706, in run_until_complete
+    self.run_forever()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 677, in run_forever
+    self._run_once()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 2057, in _run_once
+    handle._run()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\optimiser.py", line 155, in _run_single_replay
+    stats = await self._engine.run(candles, patched, self._symbol)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\replay_engine.py", line 249, in run
+    exits = position_tracker.check_exits({symbol: candle.close}, [])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\portfolio\position_tracker.py", line 188, in check_exits
+    for position in self._get_open():
+                    ^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\portfolio\position_tracker.py", line 298, in <genexpr>
+    return (p for p in self._positions.values() if p.status == "open")
+            ^
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 166, in _on_sigint
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+[2026-05-08 16:12:52,552] [31mERROR   [0m asyncio — Task exception was never retrieved
+future: <Task finished name='Task-1' coro=<main() done, defined at C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\run_autonomous.py:33> exception=KeyboardInterrupt()>
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\run_autonomous.py", line 146, in <module>
+    asyncio.run(main())
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 203, in run
+    with Runner(debug=debug, loop_factory=loop_factory) as runner:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 63, in __exit__
+    self.close()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 71, in close
+    _cancel_all_tasks(loop)
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 215, in _cancel_all_tasks
+    loop.run_until_complete(tasks.gather(*to_cancel, return_exceptions=True))
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 706, in run_until_complete
+    self.run_forever()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 677, in run_forever
+    self._run_once()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 2057, in _run_once
+    handle._run()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\run_autonomous.py", line 136, in main
+    state = await campaign.run()
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\autonomous_optimiser.py", line 198, in run
+    r1 = await self._run_round_1(symbol)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\autonomous_optimiser.py", line 326, in _run_round_1
+    results = await self._optimiser.run(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\optimiser.py", line 300, in run
+    await asyncio.gather(*tasks)
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 706, in run_until_complete
+    self.run_forever()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 677, in run_forever
+    self._run_once()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 2057, in _run_once
+    handle._run()
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\optimiser.py", line 262, in run_one
+    result = await self._runner.run_with_params(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\backtest_runner.py", line 224, in run_with_params
+    results = await self._engine.run(candles, config, symbol)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\backtesting\replay_engine.py", line 345, in run
+    open_positions = position_tracker.get_open_positions()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\portfolio\position_tracker.py", line 286, in get_open_positions
+    return list(self._get_open())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\christopher\Downloads\crypto-bot\crypto-bot\app\portfolio\position_tracker.py", line 298, in <genexpr>
+    return (p for p in self._positions.values() if p.status == "open")
+            ^
+  File "C:\Users\christopher\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 166, in _on_sigint
+    raise KeyboardInterrupt()
+KeyboardInterrupt
